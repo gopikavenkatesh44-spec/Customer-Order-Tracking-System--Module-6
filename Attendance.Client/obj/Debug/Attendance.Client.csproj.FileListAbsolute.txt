@@ -1,0 +1,9 @@
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\Attendance.Client.csproj.AssemblyReference.cache
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\MainWindow.baml
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\MainWindow.g.cs
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\App.g.cs
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\Attendance.Client_MarkupCompile.cache
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\Attendance.Client.g.resources
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\Attendance.Client.Properties.Resources.resources
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\Attendance.Client.csproj.GenerateResource.cache
+C:\Users\gopik\source\repos\Attendance.Client\obj\Debug\Attendance.Client.csproj.CoreCompileInputs.cache

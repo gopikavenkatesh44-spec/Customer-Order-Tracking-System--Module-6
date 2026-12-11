@@ -1,0 +1,1 @@
+C:\Users\gopik\source\repos\Attendance.Contracts\obj\Debug\Attendance.Contracts.csproj.AssemblyReference.cache

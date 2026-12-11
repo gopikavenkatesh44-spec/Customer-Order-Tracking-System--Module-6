@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C702FE70-7301-4708-A761-9D6652414184}|..\\Attendance.Client\\Attendance.Client.csproj|c:\\users\\gopik\\source\\repos\\attendance.client\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C702FE70-7301-4708-A761-9D6652414184}|..\\Attendance.Client\\Attendance.Client.csproj|c:\\users\\gopik\\source\\repos\\attendance.client\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Attendance.Client||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|Solution Items{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|Solution Items{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|solutionrelative:.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8E6D69-EDE2-4FB8-9457-E83838E91509}|..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj|c:\\users\\gopik\\source\\repos\\attendance.servicehost1\\attendance.servicehost1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|EmployeeAttendanceTracker||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Attendance.Contracts||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B7B493-901D-4067-B35A-61947F5C5221}|..\\Attendance.Contracts\\Attendance.Contracts.csproj|c:\\users\\gopik\\source\\repos\\attendance.contracts\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8E6D69-EDE2-4FB8-9457-E83838E91509}|..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj|c:\\users\\gopik\\source\\repos\\attendance.servicehost1\\attendance.servicehost1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8E6D69-EDE2-4FB8-9457-E83838E91509}|..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj|c:\\users\\gopik\\source\\repos\\attendance.servicehost1\\app.config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8E6D69-EDE2-4FB8-9457-E83838E91509}|..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj|c:\\users\\gopik\\source\\repos\\attendance.servicehost1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8E6D69-EDE2-4FB8-9457-E83838E91509}|..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj|c:\\users\\gopik\\source\\repos\\attendance.servicehost1\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8E6D69-EDE2-4FB8-9457-E83838E91509}|..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj|c:\\users\\gopik\\source\\repos\\attendance.servicehost1\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B7B493-901D-4067-B35A-61947F5C5221}|..\\Attendance.Contracts\\Attendance.Contracts.csproj|c:\\users\\gopik\\source\\repos\\attendance.contracts\\iattendanceservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3850EFDC-8C86-4822-B29F-3EB974E21C2D}|EmployeeAttendanceTracker.csproj|C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3850EFDC-8C86-4822-B29F-3EB974E21C2D}|EmployeeAttendanceTracker.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B7B493-901D-4067-B35A-61947F5C5221}|..\\Attendance.Contracts\\Attendance.Contracts.csproj|c:\\users\\gopik\\source\\repos\\attendance.contracts\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B7B493-901D-4067-B35A-61947F5C5221}|..\\Attendance.Contracts\\Attendance.Contracts.csproj|c:\\users\\gopik\\source\\repos\\attendance.contracts\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3850EFDC-8C86-4822-B29F-3EB974E21C2D}|EmployeeAttendanceTracker.csproj|C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3850EFDC-8C86-4822-B29F-3EB974E21C2D}|EmployeeAttendanceTracker.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3850EFDC-8C86-4822-B29F-3EB974E21C2D}|EmployeeAttendanceTracker.csproj|c:\\users\\gopik\\source\\repos\\employeeattendancetracker\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C702FE70-7301-4708-A761-9D6652414184}|..\\Attendance.Client\\Attendance.Client.csproj|c:\\users\\gopik\\source\\repos\\attendance.client\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B7B493-901D-4067-B35A-61947F5C5221}|..\\Attendance.Contracts\\Attendance.Contracts.csproj|c:\\users\\gopik\\source\\repos\\attendance.contracts\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\App.config",
+              "RelativeDocumentMoniker": "..\\Attendance.Contracts\\App.config",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\App.config",
+              "RelativeToolTip": "..\\Attendance.Contracts\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-21T06:15:00.422Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Attendance.ServiceHost1.csproj",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "RelativeDocumentMoniker": "..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "RelativeToolTip": "..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T16:49:32.044Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\Attendance.ServiceHost1\\appsettings.json",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\appsettings.json",
+              "RelativeToolTip": "..\\Attendance.ServiceHost1\\appsettings.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T07:15:18.928Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Client\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Attendance.Client\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Client\\MainWindow.xaml",
+              "RelativeToolTip": "..\\Attendance.Client\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T07:54:15.021Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\AttendanceService.cs",
+              "RelativeDocumentMoniker": "..\\Attendance.ServiceHost1\\AttendanceService.cs",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\AttendanceService.cs",
+              "RelativeToolTip": "..\\Attendance.ServiceHost1\\AttendanceService.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAIwIYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:35:49.481Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Attendance.ServiceHost1\\Program.cs",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\Program.cs",
+              "RelativeToolTip": "..\\Attendance.ServiceHost1\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:33:55.722Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\App.config",
+              "RelativeDocumentMoniker": "..\\Attendance.ServiceHost1\\App.config",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\App.config",
+              "RelativeToolTip": "..\\Attendance.ServiceHost1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-21T08:19:45.861Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Attendance.Contracts",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\Attendance.Contracts.csproj",
+              "RelativeDocumentMoniker": "..\\Attendance.Contracts\\Attendance.Contracts.csproj",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\Attendance.Contracts.csproj",
+              "RelativeToolTip": "..\\Attendance.Contracts\\Attendance.Contracts.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-19T11:08:14.14Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Attendance.ServiceHost1",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "RelativeDocumentMoniker": "..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "RelativeToolTip": "..\\Attendance.ServiceHost1\\Attendance.ServiceHost1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T01:14:45.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\.editorconfig",
+              "RelativeDocumentMoniker": ".editorconfig",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\.editorconfig",
+              "RelativeToolTip": ".editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-19T11:50:50.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Attendance.Client",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Client\\Attendance.Client.csproj",
+              "RelativeDocumentMoniker": "..\\Attendance.Client\\Attendance.Client.csproj",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Client\\Attendance.Client.csproj",
+              "RelativeToolTip": "..\\Attendance.Client\\Attendance.Client.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-22T01:14:12.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Client\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Attendance.Client\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Client\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Attendance.Client\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:54:14.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeAttendanceTracker",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\EmployeeAttendanceTracker.csproj",
+              "RelativeDocumentMoniker": "EmployeeAttendanceTracker.csproj",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\EmployeeAttendanceTracker.csproj",
+              "RelativeToolTip": "EmployeeAttendanceTracker.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-22T01:15:01.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAttendanceService.cs.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\IAttendanceService.cs.cs",
+              "RelativeDocumentMoniker": "..\\Attendance.Contracts\\IAttendanceService.cs.cs",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\IAttendanceService.cs.cs",
+              "RelativeToolTip": "..\\Attendance.Contracts\\IAttendanceService.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:47:24.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T10:15:27.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Attendance.Contracts\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\MainWindow.xaml",
+              "RelativeToolTip": "..\\Attendance.Contracts\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T10:44:09.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Attendance.Contracts\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\Attendance.Contracts\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Attendance.Contracts\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:44:09.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\EmployeeAttendanceTracker\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:15:26.45Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

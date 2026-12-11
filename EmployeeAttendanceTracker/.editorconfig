@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <connectionStrings>
+    <add name="AttendanceDB"
+         connectionString="Data Source=YOUR_SERVER_NAME;Initial Catalog=AttendanceDB;Integrated Security=True"/>
+  </connectionStrings>
+
+  <system.serviceModel>
+    <services>
+      <service name="Attendance.ServiceHost.AttendanceService">
+        <host>
+          <baseAddresses>
+            <add baseAddress="http://localhost:8000/AttendanceService"/>
+          </baseAddresses>
+        </host>
+        <endpoint address="" binding="basicHttpBinding" contract="Attendance.Contracts.IAttendanceService"/>
+        <endpoint address="mex" binding="mexHttpBinding" contract="IMetadataExchange"/>
+      </service>
+    </services>
+
+    <behaviors>
+      <serviceBehaviors>
+        <behavior>
+          <serviceMetadata httpGetEnabled="true"/>
+          <serviceDebug includeExceptionDetailInFaults="true"/>
+        </behavior>
+      </serviceBehaviors>
+    </behaviors>
+  </system.serviceModel>
+</configuration>

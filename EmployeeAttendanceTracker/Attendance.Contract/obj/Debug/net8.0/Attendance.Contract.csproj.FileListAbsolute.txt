@@ -1,0 +1,12 @@
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\bin\Debug\net8.0\Attendance.Contract.deps.json
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\bin\Debug\net8.0\Attendance.Contract.dll
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\bin\Debug\net8.0\Attendance.Contract.pdb
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.csproj.AssemblyReference.cache
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.AssemblyInfoInputs.cache
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.AssemblyInfo.cs
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.csproj.CoreCompileInputs.cache
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.dll
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\refint\Attendance.Contract.dll
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\Attendance.Contract.pdb
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\Attendance.Contract\obj\Debug\net8.0\ref\Attendance.Contract.dll

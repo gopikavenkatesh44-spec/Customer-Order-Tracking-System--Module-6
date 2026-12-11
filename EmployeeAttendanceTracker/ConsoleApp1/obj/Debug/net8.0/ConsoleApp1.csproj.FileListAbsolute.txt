@@ -1,0 +1,4 @@
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\gopik\source\repos\EmployeeAttendanceTracker\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache

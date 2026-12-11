@@ -1,0 +1,5 @@
+C:\Users\gopik\source\repos\Attendance.ServiceHost1\obj\Debug\net8.0\Attendance.ServiceHost1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gopik\source\repos\Attendance.ServiceHost1\obj\Debug\net8.0\Attendance.ServiceHost1.AssemblyInfoInputs.cache
+C:\Users\gopik\source\repos\Attendance.ServiceHost1\obj\Debug\net8.0\Attendance.ServiceHost1.AssemblyInfo.cs
+C:\Users\gopik\source\repos\Attendance.ServiceHost1\obj\Debug\net8.0\Attendance.ServiceHost1.csproj.CoreCompileInputs.cache
+C:\Users\gopik\source\repos\Attendance.ServiceHost1\obj\Debug\net8.0\Attendance.ServiceHost1.csproj.AssemblyReference.cache

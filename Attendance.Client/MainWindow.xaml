@@ -1,0 +1,33 @@
+﻿<Window x:Class="Attendance.Client.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Employee Attendance Tracker" Height="600" Width="900">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Employee Attendance Tracker" FontSize="22" FontWeight="Bold" Margin="0,0,0,20"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <Label Content="Employee ID:" VerticalAlignment="Center"/>
+                <TextBox Name="txtEmployeeId" Width="150" Margin="5,0,10,0" Text="2k23cse050"/>
+                <Label Content="From:" VerticalAlignment="Center"/>
+                <DatePicker Name="dpFrom" Width="120" Margin="5,0,10,0"/>
+                <Label Content="To:" VerticalAlignment="Center"/>
+                <DatePicker Name="dpTo" Width="120" Margin="5,0,10,0"/>
+                <Label Content="Status:" VerticalAlignment="Center"/>
+                <ComboBox Name="cbStatus" Width="100" Margin="5,0,10,0">
+                    <ComboBoxItem Content="All" IsSelected="True"/>
+                    <ComboBoxItem Content="Present"/>
+                    <ComboBoxItem Content="Completed"/>
+                </ComboBox>
+                <Button Name="btnFilter" Content="Filter" Width="80"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <Button Name="btnCheckIn" Content="Check In" Width="100" Margin="0,0,10,0"/>
+                <Button Name="btnCheckOut" Content="Check Out" Width="100"/>
+            </StackPanel>
+
+            <DataGrid Name="dgAttendance" Height="350" AutoGenerateColumns="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
